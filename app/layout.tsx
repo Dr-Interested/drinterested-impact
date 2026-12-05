@@ -9,6 +9,7 @@ import Script from "next/script"
 import { Toaster } from "@/components/ui/toaster"
 import SeoSchema from "@/components/seo-schema"
 import { generateOrganizationSchema } from "@/lib/seo-utils"
+import { SpeedInsights } from "@vercel/speed-insights/next"
 
 const inter = Inter({ subsets: ["latin"] })
 
@@ -347,6 +348,7 @@ export default function RootLayout({
             <Toaster />
           </div>
         </ThemeProvider>
+        <SpeedInsights />
       </body>
     </html>
   )
